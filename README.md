@@ -6,9 +6,9 @@ Welcome to my GitHub profile! I am a **Tech Lead**, **Senior Python/Django Softw
 
 ## 🚀 About Me
 
-- 🧑‍💻 **Current Role:** Senior Full Stack Developer at [PulseTheta](https://pulsetheta.com).  
+- 🧑‍💻 **Current Role:** Open to Work 🙂  
 - 🌍 **Location:** Cagayan De Oro City, Mindanao, Philippines (Remote).  
-- 🎯 **Expertise:** Python, Django, Snowflake, AWS, DevOps, Full-Stack Development, Clean Code Training, Unit Testing Training and Team Management
+- 🎯 **Expertise:** Python, Django, Django Rest Framework, SQL, Snowflake, Full-Stack Development, AWS, Docker, DevOps, Clean Code Training, Unit Testing Training
 - 💡 **Passions:** Solving complex problems, implementing clean code practices, and delivering high-quality, well tested software solutions.  
 
 
@@ -18,9 +18,6 @@ Welcome to my GitHub profile! I am a **Tech Lead**, **Senior Python/Django Softw
 ## 🏆 Professional Experience
 
 
-### **[PulseTheta](https://pulsetheta.com)** (October 2026 - Present)  
-**Senior Full Stack Developer**  
-- Senior Full Stack Developer for Stock Trading Options SASS
 
 
 
