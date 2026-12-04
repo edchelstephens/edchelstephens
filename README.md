@@ -184,7 +184,7 @@ Welcome to my GitHub profile! I am a **Tech Lead**, **Senior Python/Django Softw
 - **Languages & Frameworks:** JavaScript, AngularJS, React.js, HTMX, Bootstrap.  
 
 ### **DevOps & Cloud**  
-- **Platforms:** AWS (EC2, S3, RDS, SES, Route 53, Elastic Beanstalk), Google Cloud Platform (OAuth, Social Logins).  
+- **Platforms:** AWS (EC2, S3, RDS, SES, Route 53, Elastic Beanstalk), Google Cloud Platform, Vercel, Render.  
 - **Tools:** Docker, Ansible, CI/CD pipelines, Nginx, uWSGI, Celery, Redis.  
 
 ### **Additional Expertise**  
