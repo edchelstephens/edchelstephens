@@ -95,7 +95,8 @@ Welcome to my GitHub profile! I am a **Tech Lead**, **Senior Python/Django Softw
 
 ### **Backend**  
 - **Python** ⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐ (10/10)  
-- **Django** ⭐⭐⭐⭐⭐⭐⭐⭐⭐☆ (9/10)  
+- **Django** ⭐⭐⭐⭐⭐⭐⭐⭐⭐☆ (9/10)
+- **FastAPI** ⭐⭐⭐⭐⭐⭐⭐⭐☆☆ (8/10)   
 - **API Development and Management** ⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐ (10/10)  
 - **3rd Party API Integrations** ⭐⭐⭐⭐⭐⭐⭐⭐⭐☆ (9/10)  
 - **SQL** ⭐⭐⭐⭐⭐⭐⭐⭐☆☆ (8/10)  
