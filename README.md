@@ -7,6 +7,7 @@ Welcome to my GitHub profile! I am a **Tech Lead**, **Senior Python/Django Softw
 ## 🚀 About Me
 
 - 🧑‍💻 **Current Role:** Open to Work 🙂  
+- 📩 **Email:** edchelstephens@gmail.com
 - 🌍 **Location:** Cagayan De Oro City, Mindanao, Philippines (Remote).  
 - 🎯 **Expertise:** Python, Django, Django Rest Framework, SQL, Snowflake, Full-Stack Development, AWS, Docker, DevOps, Clean Code Training, Unit Testing Training
 - 💡 **Passions:** Solving complex problems, implementing clean code practices, and delivering high-quality, well tested software solutions.  
