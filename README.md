@@ -2,7 +2,7 @@
 
 Welcome to my GitHub profile! I am a **Tech Lead**, **Senior Python/Django Software Engineer**, **DevOps Engineer**, **Snowflake Data Analyst**, **Tech Lead** and **Team Manager**. With a solid background in core back-end architecture and implementation, full-stack development, cloud infrastructure, and data analytics, I am passionate about building robust, clean, efficient, well tested and scalable solutions.
 
-# 📩 Email me: edchelstephens@gmail.com 👋
+# 📩 Email me: edchelstephens@gmail.com 
 ---
 
 ## 🚀 About Me
