@@ -81,7 +81,7 @@ Welcome to my GitHub profile! I am a **Tech Lead**, **Senior Python/Django Softw
 - **[SportsDash](https://sportsdash.com.au/):** Developed a sports management system for schools in Australia. 
 - **[Yeoki/Gem Logic](https://www.gem-logic.com/)** Developed pre-accounting and jewelry business software with third-party API integrations (Bank and Stripe apis). 
 - **[EvolvePrime](https://www.evolveprime.com/):** Designed a desktop app for image processing with AWS S3 integration.
-- **[Yahshua Payroll](https://yahshuapayrollonline.com/):** Lead test engineer and code reviewer for a payroll management application.  
+- **[Yahshua Payroll](https://www.yahshuapayroll.com/):** Lead test engineer and code reviewer for a payroll management application.  
 - **[DOLO](https://www.yahshuadolo.com/):** Lead developer of a full-stack learning management system.  
 - **[Content Maximiser](https://contentmaximiser.com/):** Developed and maintained WordPress-based websites and optimized content for enhanced engagement with Divi theme.  
 - **[Bella Institute](https://bellainstitute.com/):** Built and managed WordPress full-stack website for beauty salon with customization and back-end optimizations.  
