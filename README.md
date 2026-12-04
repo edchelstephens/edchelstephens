@@ -176,7 +176,7 @@ Welcome to my GitHub profile! I am a **Tech Lead**, **Senior Python/Django Softw
 ## 🛠️ Technology Stack
 
 ### **Back-End Development**  
-- **Languages & Frameworks:** Python, Django, Django REST Framework.  
+- **Languages & Frameworks:** Python, Django, Django REST Framework, FastAPI.
 - **Database Systems:** PostgreSQL, Snowflake.  
 - **API Development:** REST APIs, 3rd-Party Integrations.  
 
